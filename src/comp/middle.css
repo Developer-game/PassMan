@@ -1,0 +1,20 @@
+@media (max-width : 640px) {
+    .middle {
+        width: 500px;
+    }
+}
+@media (max-width : 553px) {
+    .middle {
+        width: 400px;
+    }
+}
+@media (max-width : 430px) {
+    .middle {
+        width: 300px;
+    }
+}
+@media (max-width : 366px) {
+    .middle {
+        width: 240px;
+    }
+}

@@ -1,0 +1,6 @@
+@media (max-width : 362px) {
+    .header{
+        gap: 10px;
+        font-size: 20px;
+    }
+}
